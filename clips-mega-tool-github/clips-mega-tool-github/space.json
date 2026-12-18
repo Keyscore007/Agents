@@ -1,0 +1,8 @@
+{
+  "description": "A clips automation dashboard with agent teams, managers, task memory, research, clipping and posting queues for YouTube and Instagram accounts.",
+  "entry": "client/dist/index.html",
+  "name": "Clips Mega Tool",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "clips-mega-tool"
+}

@@ -1,0 +1,13 @@
+CREATE TABLE providers (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  provider TEXT NOT NULL,
+  model TEXT NOT NULL,
+  api_key TEXT NOT NULL DEFAULT '',
+  tasks TEXT NOT NULL DEFAULT 'research,clip,manager',
+  daily_quota INTEGER NOT NULL DEFAULT 0,
+  used_today INTEGER NOT NULL DEFAULT 0,
+  used_date TEXT NOT NULL DEFAULT '',
+  priority INTEGER NOT NULL DEFAULT 5,
+  enabled INTEGER NOT NULL DEFAULT 1,
+  last_error TEXT NOT NULL DEFAULT ''
+);
